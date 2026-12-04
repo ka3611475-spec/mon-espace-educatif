@@ -1,0 +1,10 @@
+MON ESPACE ÉDUCATIF — PREMIÈRE VERSION
+
+1. Ouvre index.html dans un navigateur pour voir le site.
+2. Modifie les exemples de documents dans app.js.
+3. Pour chaque document, renseigne documentUrl et correctionUrl avec des liens HTTPS publics vers tes PDF.
+4. Cette version est une maquette publique : elle ne possède pas encore d'espace administrateur ni de stockage sécurisé.
+5. Ne publie pas de mot de passe ou de clé secrète dans les fichiers HTML/JavaScript.
+
+ÉTAPE SUIVANTE
+Mettre en place Firebase (authentification administrateur, base de données et stockage des PDF), puis publier le site.

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mon Espace Éducatif : documents scolaires et corrigés gratuits.">
+  <title>Mon Espace Éducatif</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#"><span class="brand-icon">📘</span><span>Mon Espace Éducatif<small>Apprendre · Réviser · Réussir</small></span></a>
+    <nav><a href="#documents">Documents</a><a href="#matieres">Matières</a><a href="#apropos">À propos</a></nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">TON ESPACE DE RÉVISION</p>
+        <h1>Les bons documents pour <span>mieux réussir.</span></h1>
+        <p>Retrouve des exercices, des sujets et leurs corrigés, classés par niveau et par matière.</p>
+        <a class="primary-btn" href="#documents">Explorer les documents</a>
+      </div>
+      <div class="hero-art" aria-hidden="true">📚</div>
+    </section>
+
+    <section class="section" id="matieres">
+      <div class="section-heading"><div><p class="eyebrow">EXPLORE</p><h2>Les matières</h2></div></div>
+      <div class="subject-grid">
+        <button class="subject-card" data-subject="Mathématiques"><span>📐</span><b>Mathématiques</b><small>Calculs et exercices</small></button>
+        <button class="subject-card" data-subject="Physique-Chimie"><span>🧪</span><b>Physique-Chimie</b><small>Sciences et expériences</small></button>
+        <button class="subject-card" data-subject="SVT"><span>🌱</span><b>SVT</b><small>Sciences de la vie et de la Terre</small></button>
+        <button class="subject-card" data-subject="Français"><span>📖</span><b>Français</b><small>Lecture et expression</small></button>
+      </div>
+    </section>
+
+    <section class="section" id="documents">
+      <div class="section-heading">
+        <div><p class="eyebrow">BIBLIOTHÈQUE</p><h2>Documents et corrigés</h2></div>
+        <span class="count" id="doc-count">0 document</span>
+      </div>
+      <div class="filters">
+        <input id="search" type="search" placeholder="Rechercher un document..." aria-label="Rechercher un document">
+        <select id="level" aria-label="Filtrer par niveau">
+          <option value="">Toutes les classes</option>
+          <option>CP2</option><option>CE2</option><option>6e</option><option>4e</option><option>3e</option><option>2nde</option><option>1ère</option><option>Terminale D</option>
+        </select>
+        <select id="subject-filter" aria-label="Filtrer par matière">
+          <option value="">Toutes les matières</option>
+          <option>Mathématiques</option><option>Physique-Chimie</option><option>SVT</option><option>Français</option><option>Histoire-Géographie</option>
+        </select>
+      </div>
+      <div id="document-list" class="document-grid"></div>
+      <p id="empty-state" class="empty-state" hidden>Aucun document ne correspond à ta recherche.</p>
+    </section>
+
+    <section class="about section" id="apropos">
+      <div><p class="eyebrow">NOTRE OBJECTIF</p><h2>Le savoir à la portée de tous.</h2></div>
+      <p>Mon Espace Éducatif rassemble des ressources scolaires pour aider les élèves à s'entraîner, comprendre les méthodes et progresser à leur rythme.</p>
+    </section>
+  </main>
+
+  <footer><b>Mon Espace Éducatif</b><span>© <span id="year"></span> · Tous droits réservés</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>
